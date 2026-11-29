@@ -1,0 +1,814 @@
+[
+  {
+    "id": "doc-welcome",
+    "title": "當代數位出版的排版美學與 AI 協作架構",
+    "content": "<p></p>",
+    "layout": {
+      "paperSize": "A4",
+      "orientation": "portrait",
+      "margins": {
+        "top": 26,
+        "right": 25,
+        "bottom": 26,
+        "left": 25
+      },
+      "columns": 1,
+      "columnGapMm": 8,
+      "columnRule": false,
+      "defaultFontFamily": "\"Noto Serif TC\", \"Source Serif 4\", serif",
+      "headingFontFamily": "\"Noto Sans TC\", \"Outfit\", sans-serif",
+      "defaultFontSizePt": 11,
+      "lineHeight": 1.8,
+      "letterSpacingEm": 0.02,
+      "paragraphSpacingPt": 10,
+      "firstLineIndentEm": 0,
+      "textAlign": "left",
+      "headerText": "SCRIPTA EDITORIAL MONOGRAPH · 2026",
+      "footerText": "墨稿出版實驗室 · 版面排印示範文本",
+      "showPageNumbers": true,
+      "showMarginGuides": true,
+      "showBaselineGrid": false,
+      "paperTone": "crisp"
+    },
+    "comments": [
+      {
+        "id": "cmt-initial-1",
+        "authorName": "總編輯林若涵",
+        "authorColor": "#1D4ED8",
+        "quote": "繁體中文與西文混排時，建議將行高維持在 1.65 至 1.85 倍之間",
+        "text": "這段的微排版數值寫得非常精確，建議保留並可在右側「版面編排」直接示範調整效果。",
+        "resolved": false,
+        "createdAt": 1795925958047,
+        "replies": []
+      }
+    ],
+    "versions": [
+      {
+        "id": "snap-initial-1",
+        "label": "初稿定版 v1.0",
+        "authorName": "總編輯林若涵",
+        "createdAt": 1795924338047,
+        "title": "當代數位出版的排版美學與 AI 協作架構",
+        "content": "\n      <h1>當代數位出版的排版美學與 AI 協作架構</h1>\n      <p data-drop-cap=\"true\">在資訊高速流動的年代，真正能夠穿越時間並被反覆閱讀的文字，往往具備兩項特質：精準的思想結構，以及經過嚴格計算的版面呼吸感。傳統文書工具往往受限於繁瑣的樣式設定與封閉的檔案格式，使創作者在「撰寫內容」與「視覺編排」之間疲於奔命。</p>\n      <p>透過結合即時多人協作、自訂字型引擎與脈絡感知的 AI 編輯助手，每一份從草稿誕生的文件，都能夠在瀏覽器中直接完成達到印刷廠出版水準的精密排印。</p>\n      <blockquote>「好的版面設計應如透明的水晶高腳杯，讓讀者毫無阻礙地品味文字本身的醇厚滋味，而非喧賓奪主。」—— Beatrice Warde</blockquote>\n      <h2>一、微排版參數與中文混排規範</h2>\n      <p>繁體中文與西文混排時，建議將行高維持在 <strong>1.65 至 1.85</strong> 倍之間，並給予 <code>0.02em</code> 的微字距調整，能有效消除方塊漢字在長篇閱讀時的視覺擁擠感。右側「版面編排」面板提供即時的毫米級邊界、多欄切換、首行兩字元縮排與首字下沉控制。</p>\n      <div data-callout=\"true\" data-callout-tone=\"info\"><p><strong>排版提示：</strong>您可以點擊右上角「版面編排」上傳自己的 <code>.ttf</code>、<code>.otf</code> 或 <code>.woff2</code> 商業授權字型，或切換至雙欄雜誌模式檢視即時排印效果。</p></div>\n      <h2>二、出版規格對照表</h2>\n      <table>\n        <thead>\n          <tr>\n            <th>出版類型</th>\n            <th>建議紙張規格</th>\n            <th>邊界設定 (mm)</th>\n            <th>內文字體與級數</th>\n          </tr>\n        </thead>\n        <tbody>\n          <tr>\n            <td>企業年度報告</td>\n            <td>A4 直向單欄</td>\n            <td>上下 24 / 左右 24</td>\n            <td>思源黑體 · 10.5 pt</td>\n          </tr>\n          <tr>\n            <td>人文長篇書籍</td>\n            <td>A5 或 B5 裝訂</td>\n            <td>內側 26 / 外側 20</td>\n            <td>思源宋體 · 11 pt</td>\n          </tr>\n          <tr>\n            <td>期刊專題雜誌</td>\n            <td>A4 雙欄或三欄</td>\n            <td>上下 20 / 左右 18</td>\n            <td>築紫明朝 · 10 pt</td>\n          </tr>\n        </tbody>\n      </table>\n      <h2>三、立即體驗即時協作與 AI 潤飾</h2>\n      <p>試著反白選取上方任意一段文字，即可呼出懸浮式格式與 AI 工具列，進行學術語氣轉換、英文翻譯或擴寫深化；同時您也可複製頁面連結給團隊夥伴，體驗真正的跨分頁即時同步編修。</p>\n    ",
+        "layout": {
+          "paperSize": "A4",
+          "orientation": "portrait",
+          "margins": {
+            "top": 26,
+            "right": 25,
+            "bottom": 26,
+            "left": 25
+          },
+          "columns": 1,
+          "columnGapMm": 8,
+          "columnRule": false,
+          "defaultFontFamily": "\"Noto Serif TC\", \"Source Serif 4\", serif",
+          "headingFontFamily": "\"Noto Sans TC\", \"Outfit\", sans-serif",
+          "defaultFontSizePt": 11,
+          "lineHeight": 1.8,
+          "letterSpacingEm": 0.02,
+          "paragraphSpacingPt": 10,
+          "firstLineIndentEm": 0,
+          "textAlign": "left",
+          "headerText": "SCRIPTA EDITORIAL MONOGRAPH · 2026",
+          "footerText": "墨稿出版實驗室 · 版面排印示範文本",
+          "showPageNumbers": true,
+          "showMarginGuides": true,
+          "showBaselineGrid": false,
+          "paperTone": "crisp"
+        },
+        "wordCount": 571
+      }
+    ],
+    "revision": 13,
+    "updatedAt": 1795929492550,
+    "docType": "document"
+  },
+  {
+    "id": "doc-mx1e462q-0z6n",
+    "title": "未命名文件",
+    "content": "<p>00</p><table style=\"min-width: 150px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p></p></th><th colspan=\"1\" rowspan=\"1\"><p></p></th><th colspan=\"1\" rowspan=\"1\"><p></p></th><th colspan=\"1\" rowspan=\"1\"><p></p></th><th colspan=\"1\" rowspan=\"1\"><p></p></th><th colspan=\"1\" rowspan=\"1\"><p></p></th></tr><tr><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td><td colspan=\"1\" rowspan=\"1\"><p></p></td></tr></tbody></table>",
+    "layout": {
+      "paperSize": "A4",
+      "orientation": "portrait",
+      "margins": {
+        "top": 24,
+        "right": 24,
+        "bottom": 24,
+        "left": 24
+      },
+      "columns": 1,
+      "columnGapMm": 8,
+      "columnRule": false,
+      "defaultFontFamily": "\"Noto Serif TC\", \"Songti TC\", serif",
+      "headingFontFamily": "\"Noto Sans TC\", \"Plus Jakarta Sans\", sans-serif",
+      "defaultFontSizePt": 11.5,
+      "lineHeight": 1.75,
+      "letterSpacingEm": 0.02,
+      "paragraphSpacingPt": 10,
+      "firstLineIndentEm": 0,
+      "textAlign": "left",
+      "headerText": "墨稿 Scripta · 專業出版手稿",
+      "footerText": "機密編輯稿件 · 僅供內部審閱與排印",
+      "showPageNumbers": true,
+      "showMarginGuides": true,
+      "showBaselineGrid": false,
+      "paperTone": "crisp"
+    },
+    "comments": [],
+    "versions": [],
+    "revision": 7,
+    "updatedAt": 1795930202089,
+    "docType": "document"
+  },
+  {
+    "id": "deck-welcome",
+    "docType": "presentation",
+    "title": "2026 亞太數位出版與 AI 寫作平台年度策略簡報",
+    "content": "",
+    "layout": {
+      "paperSize": "A4",
+      "orientation": "portrait",
+      "margins": {
+        "top": 24,
+        "right": 24,
+        "bottom": 24,
+        "left": 24
+      },
+      "columns": 1,
+      "columnGapMm": 8,
+      "columnRule": false,
+      "defaultFontFamily": "\"Noto Serif TC\", \"Songti TC\", serif",
+      "headingFontFamily": "\"Noto Sans TC\", \"Plus Jakarta Sans\", sans-serif",
+      "defaultFontSizePt": 11.5,
+      "lineHeight": 1.75,
+      "letterSpacingEm": 0.02,
+      "paragraphSpacingPt": 10,
+      "firstLineIndentEm": 0,
+      "textAlign": "left",
+      "headerText": "墨稿 Scripta · 專業出版手稿",
+      "footerText": "機密編輯稿件 · 僅供內部審閱與排印",
+      "showPageNumbers": true,
+      "showMarginGuides": true,
+      "showBaselineGrid": false,
+      "paperTone": "crisp"
+    },
+    "presentationData": {
+      "aspectRatio": "16:9",
+      "themeId": "editorial-light",
+      "slides": [
+        {
+          "id": "slide-1",
+          "layout": "cover",
+          "title": "2026 亞太數位出版與 AI 寫作平台年度策略報告",
+          "subtitle": "從個人靈感到跨國團隊出版的次世代生產力架構",
+          "body": "簡報製作：策略產品部 · 2026 年 11 月",
+          "rightBody": "",
+          "notes": "開場先說明本次報告三大主軸：出版級排版品質、AI 輔助撰稿效率、以及即時跨團隊協作。",
+          "bgColor": "#FFFFFF",
+          "textColor": "#18181B",
+          "accentColor": "#1D4ED8",
+          "headingFont": "\"Noto Serif TC\", \"Playfair Display\", serif",
+          "bodyFont": "\"Noto Sans TC\", \"Plus Jakarta Sans\", sans-serif",
+          "titleSizePt": 34,
+          "bodySizePt": 15,
+          "align": "left"
+        },
+        {
+          "id": "slide-2",
+          "layout": "two-column",
+          "title": "核心產品競爭優勢",
+          "subtitle": "解決傳統文書工具的三大結構性痛點",
+          "body": "• 毫米級版面編排與多欄雜誌網格\n• 內建 70+ 中西文出版字型與自訂字型上傳\n• 支援 Word、Vector PDF、HTML5、LaTeX 八種格式匯出",
+          "rightBody": "• Gemini AI 脈絡感知潤飾、語氣轉換與全篇審稿\n• 毫秒級 WebSocket 跨分頁即時協作與版本快照\n• 文件、簡報與試算表統一整合於單一工作流",
+          "notes": "強調這不只是單純的編輯器，而是整合文件、簡報與試算表的完整出版套件。",
+          "bgColor": "#FFFFFF",
+          "textColor": "#18181B",
+          "accentColor": "#1D4ED8",
+          "headingFont": "\"Noto Sans TC\", \"Outfit\", sans-serif",
+          "bodyFont": "\"Noto Sans TC\", \"Plus Jakarta Sans\", sans-serif",
+          "titleSizePt": 26,
+          "bodySizePt": 15,
+          "align": "left"
+        },
+        {
+          "id": "slide-3",
+          "layout": "quote-kpi",
+          "title": "企業導入成效量化實證",
+          "subtitle": "跨部門長篇報告與簡報製作週期顯著縮短",
+          "kpiValue": "-62%",
+          "kpiLabel": "從初稿撰寫至定版排印之平均耗時降幅",
+          "body": "「過去一份雙欄年報需要文書、美編與主管來回傳檔七次；現在在同一份雲端房間內即可同步校稿並一鍵產出印刷級檔案。」",
+          "rightBody": "",
+          "notes": "舉實際客戶案例說明導入前後的工時對比。",
+          "bgColor": "#F8F5EE",
+          "textColor": "#1C1917",
+          "accentColor": "#B45309",
+          "headingFont": "\"Noto Serif TC\", \"Playfair Display\", serif",
+          "bodyFont": "\"Noto Serif TC\", \"Source Serif 4\", serif",
+          "titleSizePt": 26,
+          "bodySizePt": 15,
+          "align": "center"
+        },
+        {
+          "id": "slide-4",
+          "layout": "title-body",
+          "title": "下一季度產品演進藍圖",
+          "subtitle": "Q1–Q2 重點研發里程碑",
+          "body": "1. 智慧圖表與試算表即時連動：試算表數據更新後，簡報與文件圖表自動同步。\n2. 企業品牌字型庫漫遊：團隊上傳的商業授權字型自動於同工作區安全分發。\n3. 雙盲審查與法遵稽核模式：提供完整的修訂追蹤與合規匯出報表。",
+          "rightBody": "",
+          "notes": "邀請與會主管針對 Q2 優先順序提供回饋。",
+          "bgColor": "#111318",
+          "textColor": "#F4F4F5",
+          "accentColor": "#3B82F6",
+          "headingFont": "\"Noto Sans TC\", \"Outfit\", sans-serif",
+          "bodyFont": "\"Noto Sans TC\", \"Plus Jakarta Sans\", sans-serif",
+          "titleSizePt": 26,
+          "bodySizePt": 15,
+          "align": "left"
+        }
+      ]
+    },
+    "comments": [],
+    "versions": [],
+    "revision": 1,
+    "updatedAt": 1795929951576
+  },
+  {
+    "id": "sheet-welcome",
+    "docType": "spreadsheet",
+    "title": "2026 年度各產品線營收與毛利試算表",
+    "content": "",
+    "layout": {
+      "paperSize": "A4",
+      "orientation": "portrait",
+      "margins": {
+        "top": 24,
+        "right": 24,
+        "bottom": 24,
+        "left": 24
+      },
+      "columns": 1,
+      "columnGapMm": 8,
+      "columnRule": false,
+      "defaultFontFamily": "\"Noto Serif TC\", \"Songti TC\", serif",
+      "headingFontFamily": "\"Noto Sans TC\", \"Plus Jakarta Sans\", sans-serif",
+      "defaultFontSizePt": 11.5,
+      "lineHeight": 1.75,
+      "letterSpacingEm": 0.02,
+      "paragraphSpacingPt": 10,
+      "firstLineIndentEm": 0,
+      "textAlign": "left",
+      "headerText": "墨稿 Scripta · 專業出版手稿",
+      "footerText": "機密編輯稿件 · 僅供內部審閱與排印",
+      "showPageNumbers": true,
+      "showMarginGuides": true,
+      "showBaselineGrid": false,
+      "paperTone": "crisp"
+    },
+    "spreadsheetData": {
+      "rows": 24,
+      "cols": 10,
+      "colWidths": {
+        "0": 170,
+        "1": 115,
+        "2": 115,
+        "3": 115,
+        "4": 115,
+        "5": 130,
+        "6": 120,
+        "7": 110
+      },
+      "freezeHeader": true,
+      "defaultFontFamily": "\"Noto Sans TC\", \"Plus Jakarta Sans\", sans-serif",
+      "defaultFontSizePt": 11,
+      "cells": {
+        "A1": {
+          "raw": "部門／產品線",
+          "style": {
+            "bold": true,
+            "bgColor": "#18181B",
+            "color": "#FFFFFF",
+            "align": "left"
+          }
+        },
+        "B1": {
+          "raw": "Q1 營收",
+          "style": {
+            "bold": true,
+            "bgColor": "#18181B",
+            "color": "#FFFFFF",
+            "align": "right"
+          }
+        },
+        "C1": {
+          "raw": "Q2 營收",
+          "style": {
+            "bold": true,
+            "bgColor": "#18181B",
+            "color": "#FFFFFF",
+            "align": "right"
+          }
+        },
+        "D1": {
+          "raw": "Q3 營收",
+          "style": {
+            "bold": true,
+            "bgColor": "#18181B",
+            "color": "#FFFFFF",
+            "align": "right"
+          }
+        },
+        "E1": {
+          "raw": "Q4 營收",
+          "style": {
+            "bold": true,
+            "bgColor": "#18181B",
+            "color": "#FFFFFF",
+            "align": "right"
+          }
+        },
+        "F1": {
+          "raw": "年度總計",
+          "style": {
+            "bold": true,
+            "bgColor": "#1D4ED8",
+            "color": "#FFFFFF",
+            "align": "right"
+          }
+        },
+        "G1": {
+          "raw": "季均表現",
+          "style": {
+            "bold": true,
+            "bgColor": "#18181B",
+            "color": "#FFFFFF",
+            "align": "right"
+          }
+        },
+        "H1": {
+          "raw": "達標評估",
+          "style": {
+            "bold": true,
+            "bgColor": "#18181B",
+            "color": "#FFFFFF",
+            "align": "center"
+          }
+        },
+        "A2": {
+          "raw": "企業雲端文件授權",
+          "style": {
+            "bold": true
+          }
+        },
+        "B2": {
+          "raw": "1280000",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "C2": {
+          "raw": "1420000",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "D2": {
+          "raw": "1690000",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "E2": {
+          "raw": "1950000",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "F2": {
+          "raw": "=SUM(B2:E2)",
+          "style": {
+            "bold": true,
+            "numberFormat": "currency-twd",
+            "align": "right",
+            "bgColor": "#EFF6FF"
+          }
+        },
+        "G2": {
+          "raw": "=AVERAGE(B2:E2)",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "H2": {
+          "raw": "=IF(F2>=5000000,\"超額達標\",\"持續推進\")",
+          "style": {
+            "align": "center",
+            "color": "#15803D",
+            "bold": true
+          }
+        },
+        "A3": {
+          "raw": "AI 智慧寫作加值",
+          "style": {
+            "bold": true
+          }
+        },
+        "B3": {
+          "raw": "540000",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "C3": {
+          "raw": "680000",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "D3": {
+          "raw": "890000",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "E3": {
+          "raw": "1120000",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "F3": {
+          "raw": "=SUM(B3:E3)",
+          "style": {
+            "bold": true,
+            "numberFormat": "currency-twd",
+            "align": "right",
+            "bgColor": "#EFF6FF"
+          }
+        },
+        "G3": {
+          "raw": "=AVERAGE(B3:E3)",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "H3": {
+          "raw": "=IF(F3>=3000000,\"超額達標\",\"持續推進\")",
+          "style": {
+            "align": "center",
+            "color": "#15803D",
+            "bold": true
+          }
+        },
+        "A4": {
+          "raw": "出版字型授權市集",
+          "style": {
+            "bold": true
+          }
+        },
+        "B4": {
+          "raw": "310000",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "C4": {
+          "raw": "355000",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "D4": {
+          "raw": "410000",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "E4": {
+          "raw": "485000",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "F4": {
+          "raw": "=SUM(B4:E4)",
+          "style": {
+            "bold": true,
+            "numberFormat": "currency-twd",
+            "align": "right",
+            "bgColor": "#EFF6FF"
+          }
+        },
+        "G4": {
+          "raw": "=AVERAGE(B4:E4)",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "H4": {
+          "raw": "=IF(F4>=2000000,\"超額達標\",\"持續推進\")",
+          "style": {
+            "align": "center",
+            "color": "#B45309",
+            "bold": true
+          }
+        },
+        "A5": {
+          "raw": "企業客製化導入服務",
+          "style": {
+            "bold": true
+          }
+        },
+        "B5": {
+          "raw": "450000",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "C5": {
+          "raw": "520000",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "D5": {
+          "raw": "610000",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "E5": {
+          "raw": "740000",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "F5": {
+          "raw": "=SUM(B5:E5)",
+          "style": {
+            "bold": true,
+            "numberFormat": "currency-twd",
+            "align": "right",
+            "bgColor": "#EFF6FF"
+          }
+        },
+        "G5": {
+          "raw": "=AVERAGE(B5:E5)",
+          "style": {
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "H5": {
+          "raw": "=IF(F5>=2200000,\"超額達標\",\"持續推進\")",
+          "style": {
+            "align": "center",
+            "color": "#15803D",
+            "bold": true
+          }
+        },
+        "A6": {
+          "raw": "各季營收合計",
+          "style": {
+            "bold": true,
+            "bgColor": "#F4F4F5"
+          }
+        },
+        "B6": {
+          "raw": "=SUM(B2:B5)",
+          "style": {
+            "bold": true,
+            "bgColor": "#F4F4F5",
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "C6": {
+          "raw": "=SUM(C2:C5)",
+          "style": {
+            "bold": true,
+            "bgColor": "#F4F4F5",
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "D6": {
+          "raw": "=SUM(D2:D5)",
+          "style": {
+            "bold": true,
+            "bgColor": "#F4F4F5",
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "E6": {
+          "raw": "=SUM(E2:E5)",
+          "style": {
+            "bold": true,
+            "bgColor": "#F4F4F5",
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "F6": {
+          "raw": "=SUM(F2:F5)",
+          "style": {
+            "bold": true,
+            "bgColor": "#DBEAFE",
+            "color": "#1E40AF",
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "G6": {
+          "raw": "=AVERAGE(G2:G5)",
+          "style": {
+            "bold": true,
+            "bgColor": "#F4F4F5",
+            "numberFormat": "currency-twd",
+            "align": "right"
+          }
+        },
+        "H6": {
+          "raw": "=IF(F6>=12000000,\"年度達標\",\"待加強\")",
+          "style": {
+            "bold": true,
+            "bgColor": "#F4F4F5",
+            "align": "center",
+            "color": "#1D4ED8"
+          }
+        },
+        "A8": {
+          "raw": "毛利率基準假設",
+          "style": {
+            "bold": true,
+            "color": "#52525B"
+          }
+        },
+        "B8": {
+          "raw": "0.812",
+          "style": {
+            "numberFormat": "percent",
+            "align": "right"
+          }
+        },
+        "C8": {
+          "raw": "預估年毛利額",
+          "style": {
+            "bold": true,
+            "color": "#52525B"
+          }
+        },
+        "D8": {
+          "raw": "=F6*B8",
+          "style": {
+            "bold": true,
+            "numberFormat": "currency-twd",
+            "align": "right",
+            "color": "#0F766E"
+          }
+        }
+      }
+    },
+    "comments": [],
+    "versions": [],
+    "revision": 1,
+    "updatedAt": 1795929651576
+  },
+  {
+    "id": "deck-mx1ei6d1-6s0w",
+    "docType": "presentation",
+    "title": "Smoke Deck",
+    "content": "",
+    "layout": {
+      "paperSize": "A4",
+      "orientation": "portrait",
+      "margins": {
+        "top": 24,
+        "right": 24,
+        "bottom": 24,
+        "left": 24
+      },
+      "columns": 1,
+      "columnGapMm": 8,
+      "columnRule": false,
+      "defaultFontFamily": "\"Noto Serif TC\", \"Songti TC\", serif",
+      "headingFontFamily": "\"Noto Sans TC\", \"Plus Jakarta Sans\", sans-serif",
+      "defaultFontSizePt": 11.5,
+      "lineHeight": 1.75,
+      "letterSpacingEm": 0.02,
+      "paragraphSpacingPt": 10,
+      "firstLineIndentEm": 0,
+      "textAlign": "left",
+      "headerText": "墨稿 Scripta · 專業出版手稿",
+      "footerText": "機密編輯稿件 · 僅供內部審閱與排印",
+      "showPageNumbers": true,
+      "showMarginGuides": true,
+      "showBaselineGrid": false,
+      "paperTone": "crisp"
+    },
+    "presentationData": {
+      "aspectRatio": "16:9",
+      "themeId": "editorial-light",
+      "slides": [
+        {
+          "id": "slide-1",
+          "layout": "cover",
+          "title": "2026 亞太數位出版與 AI 寫作平台年度策略報告",
+          "subtitle": "從個人靈感到跨國團隊出版的次世代生產力架構",
+          "body": "簡報製作：策略產品部 · 2026 年 11 月",
+          "rightBody": "",
+          "notes": "開場先說明本次報告三大主軸：出版級排版品質、AI 輔助撰稿效率、以及即時跨團隊協作。",
+          "bgColor": "#FFFFFF",
+          "textColor": "#18181B",
+          "accentColor": "#1D4ED8",
+          "headingFont": "\"Noto Serif TC\", \"Playfair Display\", serif",
+          "bodyFont": "\"Noto Sans TC\", \"Plus Jakarta Sans\", sans-serif",
+          "titleSizePt": 34,
+          "bodySizePt": 15,
+          "align": "left"
+        },
+        {
+          "id": "slide-2",
+          "layout": "two-column",
+          "title": "核心產品競爭優勢",
+          "subtitle": "解決傳統文書工具的三大結構性痛點",
+          "body": "• 毫米級版面編排與多欄雜誌網格\n• 內建 70+ 中西文出版字型與自訂字型上傳\n• 支援 Word、Vector PDF、HTML5、LaTeX 八種格式匯出",
+          "rightBody": "• Gemini AI 脈絡感知潤飾、語氣轉換與全篇審稿\n• 毫秒級 WebSocket 跨分頁即時協作與版本快照\n• 文件、簡報與試算表統一整合於單一工作流",
+          "notes": "強調這不只是單純的編輯器，而是整合文件、簡報與試算表的完整出版套件。",
+          "bgColor": "#FFFFFF",
+          "textColor": "#18181B",
+          "accentColor": "#1D4ED8",
+          "headingFont": "\"Noto Sans TC\", \"Outfit\", sans-serif",
+          "bodyFont": "\"Noto Sans TC\", \"Plus Jakarta Sans\", sans-serif",
+          "titleSizePt": 26,
+          "bodySizePt": 15,
+          "align": "left"
+        },
+        {
+          "id": "slide-3",
+          "layout": "quote-kpi",
+          "title": "企業導入成效量化實證",
+          "subtitle": "跨部門長篇報告與簡報製作週期顯著縮短",
+          "kpiValue": "-62%",
+          "kpiLabel": "從初稿撰寫至定版排印之平均耗時降幅",
+          "body": "「過去一份雙欄年報需要文書、美編與主管來回傳檔七次；現在在同一份雲端房間內即可同步校稿並一鍵產出印刷級檔案。」",
+          "rightBody": "",
+          "notes": "舉實際客戶案例說明導入前後的工時對比。",
+          "bgColor": "#F8F5EE",
+          "textColor": "#1C1917",
+          "accentColor": "#B45309",
+          "headingFont": "\"Noto Serif TC\", \"Playfair Display\", serif",
+          "bodyFont": "\"Noto Serif TC\", \"Source Serif 4\", serif",
+          "titleSizePt": 26,
+          "bodySizePt": 15,
+          "align": "center"
+        },
+        {
+          "id": "slide-4",
+          "layout": "title-body",
+          "title": "下一季度產品演進藍圖",
+          "subtitle": "Q1–Q2 重點研發里程碑",
+          "body": "1. 智慧圖表與試算表即時連動：試算表數據更新後，簡報與文件圖表自動同步。\n2. 企業品牌字型庫漫遊：團隊上傳的商業授權字型自動於同工作區安全分發。\n3. 雙盲審查與法遵稽核模式：提供完整的修訂追蹤與合規匯出報表。",
+          "rightBody": "",
+          "notes": "邀請與會主管針對 Q2 優先順序提供回饋。",
+          "bgColor": "#111318",
+          "textColor": "#F4F4F5",
+          "accentColor": "#3B82F6",
+          "headingFont": "\"Noto Sans TC\", \"Outfit\", sans-serif",
+          "bodyFont": "\"Noto Sans TC\", \"Plus Jakarta Sans\", sans-serif",
+          "titleSizePt": 26,
+          "bodySizePt": 15,
+          "align": "left"
+        }
+      ]
+    },
+    "comments": [],
+    "versions": [],
+    "revision": 1,
+    "updatedAt": 1795930256053,
+    "ownerId": "u-f1d925767c4b529e",
+    "ownerName": "SmokeTester",
+    "visibility": "private"
+  }
+]

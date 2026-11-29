@@ -1,0 +1,6 @@
+{
+  "name": "墨稿 Scripta — 出版級線上文書與 AI 協作工作室",
+  "description": "超越傳統文書處理的新世代線上出版與寫作平台，具備專業版面編排、自訂字型上傳、多格式匯出、即時多人協作與 Gemini AI 寫作輔助。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
